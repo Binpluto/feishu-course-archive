@@ -1,0 +1,21 @@
+# Local files and private task material
+.DS_Store
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.pem
+*.key
+*credentials*.json
+*token*.json
+secrets/
+private/
+local/
+workspace/
+*.mp4
+*.mov
+*.m4a
+*.mp3
+*.wav
+*.pptx
+*.pdf
